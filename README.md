@@ -6,6 +6,17 @@ A proposta é adaptar piadas, trocadilhos, gírias e expressões para a cultura 
 
 > **Aviso legal:** Este repositório contém apenas scripts Python, glossário e arquivos JSON com as traduções autorais. Nenhuma ROM, ISO, VPK, textura ou texto original extraído do jogo é distribuído aqui. Você precisa da sua própria cópia legal de *Animal Crossing (USA, GAFE01)*.
 
+## Créditos ao port de PS Vita
+
+Esta tradução foi preparada e testada para funcionar no port nativo de **Animal Crossing (GameCube) para PS Vita**:
+
+- **Port:** [ACGC-Vita-Port](https://github.com/Brendonm17/ACGC-Vita-Port)
+- **Criador:** [Brendonm17](https://github.com/Brendonm17)
+
+Todo o crédito pelo port, otimizações e camada de compatibilidade no PS Vita vai para o **Brendonm17** e os colaboradores listados no repositório oficial do [ACGC-Vita-Port](https://github.com/Brendonm17/ACGC-Vita-Port).
+
+---
+
 ## Estrutura
 
 ```text
@@ -58,7 +69,6 @@ Requer **Python 3.10+** (apenas biblioteca padrão).
 - As tabelas `*_table.bin` armazenam offsets de **fim** (`[end_0, end_1, ..., end_{N-1}]`), com `start_0 = 0` implícito.
 - O `validate_and_inject.py` exige correspondência exata de sequência de tags `{CC:...}` / `{BTN}` / `{CLEAR}` / `{END}` / `{PLAYER}` / `{TOWN}` entre original e tradução, e respeita o limite individual `mMsg_MSG_BUF_MAX` (1.536 B) e o tamanho alocado de cada `.bin` no `RARC`.
 
-## Créditos e Referências
+## Referência técnica
 
-- **Port de PS Vita:** [ACGC-Vita-Port](https://github.com/Brendonm17/ACGC-Vita-Port) por [@Brendonm17](https://github.com/Brendonm17)
-- **Referência técnica (encoding e control codes):** [ACreTeam/ac-decomp](https://github.com/ACreTeam/ac-decomp)
+- **Encoding e control codes:** [ACreTeam/ac-decomp](https://github.com/ACreTeam/ac-decomp)
