@@ -1,0 +1,20 @@
+# Arquivos do jogo / ROMs / assets originais (não distribuir)
+Animal Crossing/
+*.iso
+*.gcm
+*.ciso
+*.vpk
+*.vtc
+*.arc
+*.bin
+
+# Extrações brutas e saídas geradas localmente
+translation_work/extracted/
+translation_work/output/
+
+# Cache Python e arquivos de sistema/editor
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
