@@ -1,6 +1,6 @@
 # Animal Crossing (GameCube — USA / `GAFE01`) — Tradução PT-BR
 
-Projeto de localização em **português brasileiro** para *Animal Crossing* (Nintendo GameCube, `GAFE01`), testado também no port nativo de **PS Vita**.
+Projeto de localização em **português brasileiro** para *Animal Crossing* (Nintendo GameCube, `GAFE01`), testado também no port nativo de PS Vita [ACGC-Vita-Port](https://github.com/Brendonm17/ACGC-Vita-Port) criado por [@Brendonm17](https://github.com/Brendonm17).
 
 A proposta é adaptar piadas, trocadilhos, gírias e expressões para a cultura brasileira, mantendo os nomes de **locais originais** e **NPCs especiais** e localizando nomes de **peixes, insetos e itens** — sempre respeitando os códigos de controle e os limites fixos de buffer do jogo.
 
@@ -57,3 +57,8 @@ Requer **Python 3.10+** (apenas biblioteca padrão).
 - O codec segue o mapeamento de `ACreTeam/ac-decomp` (`include/m_font.h` e `src/game/m_font_main.c_inc`), incluindo todos os 123 opcodes `0x7F` e tags `0x80`.
 - As tabelas `*_table.bin` armazenam offsets de **fim** (`[end_0, end_1, ..., end_{N-1}]`), com `start_0 = 0` implícito.
 - O `validate_and_inject.py` exige correspondência exata de sequência de tags `{CC:...}` / `{BTN}` / `{CLEAR}` / `{END}` / `{PLAYER}` / `{TOWN}` entre original e tradução, e respeita o limite individual `mMsg_MSG_BUF_MAX` (1.536 B) e o tamanho alocado de cada `.bin` no `RARC`.
+
+## Créditos e Referências
+
+- **Port de PS Vita:** [ACGC-Vita-Port](https://github.com/Brendonm17/ACGC-Vita-Port) por [@Brendonm17](https://github.com/Brendonm17)
+- **Referência técnica (encoding e control codes):** [ACreTeam/ac-decomp](https://github.com/ACreTeam/ac-decomp)
